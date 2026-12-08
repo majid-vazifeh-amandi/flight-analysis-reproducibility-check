@@ -1,0 +1,28 @@
+name: Reproducibility check
+
+# Runs on every push, and by hand from the Actions tab ("Run workflow").
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  rerun:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Re-run the analysis and compare with the original numbers
+        run: python src/rerun.py
+
+      - name: Upload report and charts
+        uses: actions/upload-artifact@v4
+        with:
+          name: reproducibility-report
+          path: reports/

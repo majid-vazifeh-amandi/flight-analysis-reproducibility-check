@@ -1,0 +1,271 @@
+{
+  "_about": "Every number shown in the original analysis (a 14-slide presentation, Dec 2026). The re-run compares its own results against these values. 'slide' = slide number in that presentation, 'tol' = allowed rounding difference.",
+  "H1_cancel_rate_normal_pct": {
+    "value": 0.7,
+    "tol": 0.1,
+    "slide": 5,
+    "label": "Cancellation rate, normal days (%)"
+  },
+  "H1_cancel_rate_storm_pct": {
+    "value": 25.0,
+    "tol": 0.1,
+    "slide": 5,
+    "label": "Cancellation rate, storm (%)"
+  },
+  "H1_cancel_rate_aftermath_pct": {
+    "value": 15.2,
+    "tol": 0.1,
+    "slide": 5,
+    "label": "Cancellation rate, aftermath (%)"
+  },
+  "H1_storm_vs_normal_x": {
+    "value": 36,
+    "tol": 1,
+    "slide": 5,
+    "label": "Storm vs. normal (times)"
+  },
+  "H1_avg_dep_delay_normal_min": {
+    "value": 13,
+    "tol": 0.5,
+    "slide": 5,
+    "label": "Avg. departure delay, normal (min)"
+  },
+  "H1_avg_dep_delay_storm_min": {
+    "value": 62,
+    "tol": 0.5,
+    "slide": 5,
+    "label": "Avg. departure delay, storm (min)"
+  },
+  "H1_cancelled_storm_n": {
+    "value": 3201,
+    "tol": 0,
+    "slide": 5,
+    "label": "Cancelled departures, storm"
+  },
+  "H1_storm_BUF_pct": {
+    "value": 59.0,
+    "tol": 0.1,
+    "slide": 6,
+    "label": "Storm cancellation rate BUF (%)"
+  },
+  "H1_storm_MDW_pct": {
+    "value": 49.7,
+    "tol": 0.1,
+    "slide": 6,
+    "label": "Storm cancellation rate MDW (%)"
+  },
+  "H1_storm_DEN_pct": {
+    "value": 28.8,
+    "tol": 0.1,
+    "slide": 6,
+    "label": "Storm cancellation rate DEN (%)"
+  },
+  "H1_storm_ORD_pct": {
+    "value": 16.1,
+    "tol": 0.1,
+    "slide": 6,
+    "label": "Storm cancellation rate ORD (%)"
+  },
+  "H1_storm_PHX_pct": {
+    "value": 15.7,
+    "tol": 0.1,
+    "slide": 6,
+    "label": "Storm cancellation rate PHX (%)"
+  },
+  "H1_storm_weather_coded_pct": {
+    "value": 58,
+    "tol": 0.5,
+    "slide": 6,
+    "label": "Storm cancellations coded 'weather' (%)"
+  },
+  "H1_BUF_full_closure_days": {
+    "value": "Dec 24–26",
+    "slide": 2,
+    "label": "Days with 100 % cancellations at BUF"
+  },
+  "H2_drop24h_DEN_c": {
+    "value": -35.0,
+    "tol": 0.1,
+    "slide": 7,
+    "label": "Biggest 24 h temperature drop DEN (°C)"
+  },
+  "H2_drop24h_ORD_c": {
+    "value": -22.8,
+    "tol": 0.1,
+    "slide": 7,
+    "label": "Biggest 24 h temperature drop ORD (°C)"
+  },
+  "H2_drop24h_MDW_c": {
+    "value": -23.4,
+    "tol": 0.1,
+    "slide": 7,
+    "label": "Biggest 24 h temperature drop MDW (°C)"
+  },
+  "H2_drop24h_BUF_c": {
+    "value": -19.0,
+    "tol": 0.1,
+    "slide": 7,
+    "label": "Biggest 24 h temperature drop BUF (°C)"
+  },
+  "H2_drop24h_PHX_c": {
+    "value": -8.9,
+    "tol": 0.1,
+    "slide": 7,
+    "label": "Biggest 24 h temperature drop PHX (°C)"
+  },
+  "H2_BUF_snow_hours_per_day_storm": {
+    "value": 15,
+    "tol": 0.5,
+    "slide": 8,
+    "label": "BUF snow hours per day, storm"
+  },
+  "H2_BUF_max_wind_kmh": {
+    "value": 72,
+    "tol": 0.5,
+    "slide": 8,
+    "label": "BUF max wind speed (km/h)"
+  },
+  "H2_BUF_min_pressure_hpa": {
+    "value": 982,
+    "tol": 0.5,
+    "slide": 8,
+    "label": "BUF lowest pressure (hPa)"
+  },
+  "H3_snow_vs_cancel_spearman": {
+    "value": 0.35,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Snow hours vs. % cancelled (Spearman)"
+  },
+  "H3_snow_vs_cancel_pearson": {
+    "value": 0.5,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Snow hours vs. % cancelled (Pearson)"
+  },
+  "H3_mintemp_vs_cancel_spearman": {
+    "value": -0.27,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Min. temperature vs. % cancelled (Spearman)"
+  },
+  "H3_mintemp_vs_cancel_pearson": {
+    "value": -0.37,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Min. temperature vs. % cancelled (Pearson)"
+  },
+  "H3_maxwind_vs_cancel_spearman": {
+    "value": 0.26,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Max. wind vs. % cancelled (Spearman)"
+  },
+  "H3_maxwind_vs_cancel_pearson": {
+    "value": 0.37,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Max. wind vs. % cancelled (Pearson)"
+  },
+  "H3_prcp_vs_cancel_spearman": {
+    "value": 0.15,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Precipitation vs. % cancelled (Spearman)"
+  },
+  "H3_cold_vs_delay": {
+    "value": -0.58,
+    "tol": 0.01,
+    "slide": 9,
+    "label": "Min. temperature vs. avg. departure delay (shown without method)"
+  },
+  "H3_weather_share_BUF_pct": {
+    "value": 87,
+    "tol": 0.5,
+    "slide": 10,
+    "label": "Weather share of cancellations BUF (%)"
+  },
+  "H3_weather_share_ORD_pct": {
+    "value": 71,
+    "tol": 0.5,
+    "slide": 10,
+    "label": "Weather share of cancellations ORD (%)"
+  },
+  "H3_weather_share_DEN_pct": {
+    "value": 46,
+    "tol": 0.5,
+    "slide": 10,
+    "label": "Weather share of cancellations DEN (%)"
+  },
+  "H3_weather_share_MDW_pct": {
+    "value": 32,
+    "tol": 0.5,
+    "slide": 10,
+    "label": "Weather share of cancellations MDW (%)"
+  },
+  "H3_weather_share_PHX_pct": {
+    "value": 19,
+    "tol": 0.5,
+    "slide": 10,
+    "label": "Weather share of cancellations PHX (%)"
+  },
+  "H4_WN_peak_cancel_pct": {
+    "value": 78,
+    "tol": 1,
+    "slide": 11,
+    "label": "Southwest peak daily cancellation rate (%)"
+  },
+  "H4_WN_peak_day": {
+    "value": "2022-12-26",
+    "slide": 11,
+    "label": "Southwest peak day"
+  },
+  "H4_WN_aftermath_airline_coded_pct": {
+    "value": 98,
+    "tol": 0.5,
+    "slide": 11,
+    "label": "Southwest aftermath cancellations coded 'airline' (%)"
+  },
+  "H4_other_aftermath_airline_coded_pct": {
+    "value": 18,
+    "tol": 0.5,
+    "slide": 11,
+    "label": "Other airlines' aftermath cancellations coded 'airline' (%)"
+  },
+  "H4_WN_share_of_flights_pct": {
+    "value": 30,
+    "tol": 0.5,
+    "slide": 11,
+    "label": "Southwest share of all flights (%)"
+  },
+  "H4_PHX_WN_storm_pct": {
+    "value": 32.5,
+    "tol": 0.1,
+    "slide": 12,
+    "label": "PHX Southwest cancellation rate, storm (%)"
+  },
+  "H4_PHX_WN_aftermath_pct": {
+    "value": 40.4,
+    "tol": 0.1,
+    "slide": 12,
+    "label": "PHX Southwest cancellation rate, aftermath (%)"
+  },
+  "H4_PHX_other_storm_pct": {
+    "value": 6.3,
+    "tol": 0.1,
+    "slide": 12,
+    "label": "PHX other airlines' cancellation rate, storm (%)"
+  },
+  "H4_PHX_other_aftermath_pct": {
+    "value": 0.9,
+    "tol": 0.1,
+    "slide": 12,
+    "label": "PHX other airlines' cancellation rate, aftermath (%)"
+  },
+  "H4_PHX_max_wind_kmh": {
+    "value": 14,
+    "tol": 0.5,
+    "slide": 12,
+    "label": "PHX max daily wind, whole month (km/h, slide says 'under 14')"
+  }
+}
